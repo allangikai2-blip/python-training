@@ -1,5 +1,6 @@
 fruits=['Banana', 'oranges', 'mango', 'grapes', 'lemon']
 print(fruits)
+print(1 in fruits)
 print(type(fruits))
 
 
@@ -23,3 +24,7 @@ print(fruits)
 
 fruits.insert(3, "passion")
 print(fruits)
+
+
+
+
