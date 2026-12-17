@@ -84,4 +84,29 @@ elif  isinstance(car,str):
 else:
     print('unknown type')
 
+#Write a Python program that checks if a variable student_score is 
+# greater than 90. If true, check if the attendance is greater than 80. If both conditions are true, print "Excellent student", otherwise print 
+# "Good score, but attendance needs improvement"
+
+student_score=98
+attendance=82
+if student_score>=90:
+    if True:
+        print('proceed')
     
+    if attendance>=80:
+        if True:
+            print('proceed')
+    else:
+         print('excellent score but improve on attendance')
+
+    if student_score>=90 and attendance>=80:
+        print('excellent student')
+  
+      
+else:
+    print('good score, but attendance needs improvement')
+          
+
+
+
